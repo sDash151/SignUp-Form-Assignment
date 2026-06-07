@@ -1,0 +1,154 @@
+body {
+	background-color: black;
+	color: white;
+}
+
+.form-title {
+		color: #fff;
+    font-family: Inter;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+.container {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+	 justify-content: center;
+	 margin: 0 auto;
+	 min-height: 100vh;
+	 margin-bottom: 100px;
+}
+
+.signup-form {
+	 width: 800px;
+	 max-width: 80%;
+	 display: flex;
+	 flex-direction: column;
+	 align-items: center;
+	 justify-content: center;
+	 gap: 5px;
+	 margin: 0 auto;
+}
+
+.signup-form input {
+	  width: 100%;
+	  box-sizing: border-box;
+	  color: #fff;
+    font-family: Inter;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    border: none;
+    padding: 10px;
+    background-color: transparent;
+    border-bottom: 1px solid white;
+}
+
+.signup-form input[type="date"] {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.signup-form input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: invert(1);
+}
+
+.signup-form input::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+.signup-form input:focus {
+    outline: none;
+    border-bottom: 2px solid white;
+}
+
+.radio-group {
+		display: flex;
+		gap: 20px;
+		width: 100%;
+		font-family: Inter;
+		font-size: 26px;
+		font-style: normal;
+		font-weight: 300;
+		line-height: normal;
+		margin-bottom: 20px;
+}
+
+.radio-group label {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		cursor: pointer;
+		color: white;
+}
+
+.radio-group input[type="radio"] {
+		width: auto;
+		border: none;
+		border-bottom: none;
+		width: 20px;
+		height: 20px;
+		padding: 0;
+		background-color: transparent;
+		cursor: pointer;
+}
+
+.checkbox-group {
+		display: flex;
+		align-items: center;
+		width: 100%;
+		font-family: Inter;
+		font-size: 26px;
+		font-style: normal;
+		font-weight: 300;
+		line-height: normal;
+		margin-bottom: 20px;
+}
+
+.checkbox-group label {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		cursor: pointer;
+		color: white;
+}
+
+.checkbox-group input[type="checkbox"] {
+		width: auto;
+		border: none;
+		border-bottom: none;
+		width: 20px;
+		height: 20px;
+		padding: 0;
+		background-color: transparent;
+		cursor: pointer;
+}
+
+
+
+.signup-form button {
+		width: 200px;
+		padding: 10px;
+		border: none;
+		border-radius: 5px;
+    background-color: white;
+    color: #000;
+    font-family: Inter;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+		cursor: pointer;
+}
+
+
